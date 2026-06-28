@@ -1,0 +1,9 @@
+{
+  "name": "procedure-to-visio-layout-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "elkjs": "^0.9.3"
+  }
+}

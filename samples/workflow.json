@@ -1,0 +1,157 @@
+{
+  "title": "Plan Anual de Capacitación",
+  "lanes": [
+    "Analista de Talento Humano",
+    "Responsables de las Unidades Administrativas",
+    "Jefe Administrativo Financiero",
+    "Jefe del Cuerpo de Bomberos"
+  ],
+  "nodes": [
+    {
+      "id": "START",
+      "type": "start",
+      "lane": "Analista de Talento Humano",
+      "name": "Inicio"
+    },
+    {
+      "id": "A1",
+      "type": "task",
+      "lane": "Analista de Talento Humano",
+      "name": "Identificar necesidades de capacitación"
+    },
+    {
+      "id": "A2",
+      "type": "task",
+      "lane": "Responsables de las Unidades Administrativas",
+      "name": "Receptar y remitir información del personal a cargo"
+    },
+    {
+      "id": "A3",
+      "type": "task",
+      "lane": "Analista de Talento Humano",
+      "name": "Consolidar y realizar el Plan Anual de Capacitación"
+    },
+    {
+      "id": "G3_1",
+      "type": "exclusiveGateway",
+      "lane": "Analista de Talento Humano",
+      "name": "¿Existen observaciones?"
+    },
+    {
+      "id": "A4",
+      "type": "task",
+      "lane": "Analista de Talento Humano",
+      "name": "Comunicar observaciones"
+    },
+    {
+      "id": "A5",
+      "type": "task",
+      "lane": "Jefe Administrativo Financiero",
+      "name": "Revisar el Plan Anual de Capacitación"
+    },
+    {
+      "id": "G5_1",
+      "type": "exclusiveGateway",
+      "lane": "Jefe Administrativo Financiero",
+      "name": "¿Existen observaciones?"
+    },
+    {
+      "id": "A6",
+      "type": "task",
+      "lane": "Jefe Administrativo Financiero",
+      "name": "Comunicar observaciones"
+    },
+    {
+      "id": "A7",
+      "type": "task",
+      "lane": "Jefe Administrativo Financiero",
+      "name": "Solicitar aprobación del Plan Anual de Capacitación"
+    },
+    {
+      "id": "G8",
+      "type": "exclusiveGateway",
+      "lane": "Jefe del Cuerpo de Bomberos",
+      "name": "Aprobar el Plan Anual de Capacitación."
+    },
+    {
+      "id": "A9",
+      "type": "task",
+      "lane": "Jefe Administrativo Financiero",
+      "name": "Incluir en el presupuesto institucional"
+    },
+    {
+      "id": "A10",
+      "type": "task",
+      "lane": "Analista de Talento Humano",
+      "name": "Ejecutar el Plan Anual de Capacitación"
+    },
+    {
+      "id": "END",
+      "type": "end",
+      "lane": "Analista de Talento Humano",
+      "name": "Fin"
+    }
+  ],
+  "flows": [
+    {
+      "source": "START",
+      "target": "A1"
+    },
+    {
+      "source": "A1",
+      "target": "A2"
+    },
+    {
+      "source": "A2",
+      "target": "A3"
+    },
+    {
+      "source": "A3",
+      "target": "G3_1"
+    },
+    {
+      "source": "G3_1",
+      "target": "A4"
+    },
+    {
+      "source": "A4",
+      "target": "A3"
+    },
+    {
+      "source": "A4",
+      "target": "A5"
+    },
+    {
+      "source": "A5",
+      "target": "G5_1"
+    },
+    {
+      "source": "G5_1",
+      "target": "A6"
+    },
+    {
+      "source": "A6",
+      "target": "A3"
+    },
+    {
+      "source": "A6",
+      "target": "A7"
+    },
+    {
+      "source": "A7",
+      "target": "G8"
+    },
+    {
+      "source": "G8",
+      "target": "A9"
+    },
+    {
+      "source": "A9",
+      "target": "A10"
+    },
+    {
+      "source": "A10",
+      "target": "END"
+    }
+  ]
+}

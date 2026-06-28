@@ -1,0 +1,7 @@
+streamlit
+python-docx
+lxml
+openai
+python-dotenv
+bpmn-to-visio
+pywin32; platform_system == "Windows"
